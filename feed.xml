@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Test site</title>
+    <link href="https://denizjohns.github.io/test-site/feed.xml" rel="self" />
+    <link href="https://denizjohns.github.io/test-site" />
+    <updated>2025-12-28T18:45:07+00:00</updated>
+    <author>
+        <name>M Z</name>
+    </author>
+    <id>https://denizjohns.github.io/test-site</id>
+
+    <entry>
+        <title>Test post</title>
+        <author>
+            <name>M Z</name>
+        </author>
+        <link href="https://denizjohns.github.io/test-site/test-post.html"/>
+        <id>https://denizjohns.github.io/test-site/test-post.html</id>
+
+        <updated>2025-12-28T18:45:07+00:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Test post text
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Test post text</p>
+            ]]>
+        </content>
+    </entry>
+</feed>

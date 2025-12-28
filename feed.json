@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Test site",
+    "description": "",
+    "home_page_url": "https://denizjohns.github.io/test-site",
+    "feed_url": "https://denizjohns.github.io/test-site/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "M Z"
+    },
+    "items": [
+        {
+            "id": "https://denizjohns.github.io/test-site/test-post.html",
+            "url": "https://denizjohns.github.io/test-site/test-post.html",
+            "title": "Test post",
+            "summary": "Test post text",
+            "content_html": "<p>Test post text</p>",
+            "author": {
+                "name": "M Z"
+            },
+            "tags": [
+            ],
+            "date_published": "2025-12-28T18:45:07+00:00",
+            "date_modified": "2025-12-28T18:45:07+00:00"
+        }
+    ]
+}
